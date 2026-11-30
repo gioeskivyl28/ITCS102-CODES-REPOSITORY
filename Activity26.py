@@ -9,7 +9,7 @@ while True:
     print("1 - LOOP")
     print("2 - STUDENT")
     print("3 - FIBONACCI")
-    print("4- SQUARE")
+    print("4 - SQUARE")
     print("5 - EXIT")
     print("")
 
