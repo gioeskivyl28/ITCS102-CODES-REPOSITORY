@@ -16,13 +16,17 @@ while True:
     tanong = input("Enter an option (1-5): ")
 
     if tanong == "1":
-        loop()
+        value = input("Enter a value for LOOP: ")
+        loop(value)
     elif tanong  == "2":
-        student()
+        value = input("Enter a value for STUDENT: ")
+        student(value)
     elif tanong == "3":
-        fibonacci()
+        value = input("Enter a value for FIBONACCI: ")
+        fibonacci(value)
     elif tanong == "4":
-        square()
+        value = input("Enter a value for SQUARE: ")
+        square(value)
     elif tanong == "5":
         print("Exiting program...")
         break
